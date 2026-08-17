@@ -1,1 +1,1 @@
-FROM fedora.latest
+FROM fedora:latest
