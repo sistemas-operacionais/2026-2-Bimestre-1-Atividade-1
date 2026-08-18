@@ -1,0 +1,8 @@
+cat > Dockerfile <<'EOF'
+FROM fedora:latest
+RUN dnf update -y && dnf install -y fish python3 gcc
+CMD ["/usr/bin/fish"]
+EOF
+
+docker build -t fedora-menor:latest .
+docker run -it --name cont-final fedora-menor:latest
