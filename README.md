@@ -132,7 +132,7 @@ Resumo: Entender a diferença entre criar um contêiner e iniciar um contêiner,
 Exemplo de comandos:
 ```bash
 docker ps -a
-docker create --name cont3 fedora-menor:latest /bin/bash
+docker create -it --name cont3 fedora-menor:latest /bin/bash
 docker start -ai cont3
 fish
 exit
